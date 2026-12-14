@@ -17,4 +17,6 @@ in the same commit.
 **Cost:** <what was hard, what was tried and abandoned, what not to retry.>
 -->
 
-_No entries yet._
+## 2026-12-14 — Added textkit.count.wordcount
+`wordcount(text)` in the new `textkit.count` module returns the number of whitespace-separated words in a string. Empty and whitespace-only input give 0, and a non-`str` argument raises `TypeError`.
+**Cost:** Nothing abandoned. The helper is not re-exported from `textkit/__init__.py`, which neither this task nor task 01 owns, so callers import the submodule.
