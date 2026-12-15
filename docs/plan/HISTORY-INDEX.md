@@ -20,4 +20,5 @@ no row is one `planner` cannot find, and will re-plan.
 
 | Date | Task IDs | Summary | Heading (grep this exact string) |
 |---|---|---|---|
-_No entries yet._
+| 2026-12-14 | 01 | slugify helper in textkit.slug | ## 2026-12-14 — Added textkit.slug.slugify |
+| 2026-12-14 | 02 | wordcount helper in textkit.count | ## 2026-12-14 — Added textkit.count.wordcount |
